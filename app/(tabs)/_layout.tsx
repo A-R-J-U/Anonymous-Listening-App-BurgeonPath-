@@ -1,5 +1,6 @@
 import { Tabs } from "expo-router";
 import { Ionicons } from "@expo/vector-icons";
+import Feather from '@expo/vector-icons/Feather';
 
 export default function TabsLayout() {
   return (
@@ -47,11 +48,20 @@ export default function TabsLayout() {
       />
 
       <Tabs.Screen
-        name="Profile"
+        name="Sessions"
         options={{
-          title: "Profile",
+          title: "Sessions",
           tabBarIcon: ({ color }) => (
             <Ionicons name="person-outline" size={24} color={color} />
+          ),
+        }}
+      />
+      <Tabs.Screen
+        name="Modules"
+        options={{
+          title: "Listener Training Hub",
+          tabBarIcon: ({ color }) => (
+            <Feather name="book-open" size={24} color={color} />
           ),
         }}
       />

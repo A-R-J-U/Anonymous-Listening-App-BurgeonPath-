@@ -37,6 +37,7 @@ export default function HomeLayout() {
         options={{ title: "My Earnings & Metrics" }}
       />
       <Stack.Screen name="payout" options={{ title: "Payout History" }} />
+      <Stack.Screen name="Withdrawals" options={{ title: "Withdrawals" }} />
     </Stack>
   );
 }

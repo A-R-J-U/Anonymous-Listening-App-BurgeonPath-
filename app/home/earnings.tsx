@@ -34,7 +34,7 @@ const DashboardScreen = () => {
           <Text style={styles.balanceText}>₹4,500.00</Text>
 
           {/* Primary Action Button using Accent Color */}
-          <TouchableOpacity style={styles.primaryButton}>
+          <TouchableOpacity style={styles.primaryButton} onPress={()=>router.push("/home/Withdrawals")}>
             <Text style={styles.primaryButtonText}>Withdraw Funds</Text>
           </TouchableOpacity>
 

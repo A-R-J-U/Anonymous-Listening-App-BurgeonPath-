@@ -84,7 +84,7 @@ export default function SettingsScreen() {
             <SettingSection title="Account Management">
               <SettingItem
                 label="Change Password"
-                onPress={() => {}}
+                onPress={() => router.push("/settings/ChangePass")}
                 isLast={true}
               />
             </SettingSection>

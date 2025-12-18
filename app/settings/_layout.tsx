@@ -37,6 +37,10 @@ export default function SettingsLayout() {
         name="QualificationUpload"
         options={{ title: "Listener Qualification Upload" }}
       />
+      <Stack.Screen
+        name="ChangePass"
+        options={{ title: "Change Password" }}
+      />
     </Stack>
   );
 }

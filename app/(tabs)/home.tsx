@@ -68,10 +68,10 @@ export default function App() {
               <Text style={styles.statValue}>₹4,500</Text>
             </TouchableOpacity>
 
-            <View style={styles.statCard}>
+            <TouchableOpacity style={styles.statCard}>
               <Text style={styles.statLabel}>Sessions</Text>
               <Text style={styles.statValue}>12</Text>
-            </View>
+            </TouchableOpacity>
 
             <View style={styles.statCard}>
               <Text style={styles.statLabel}>Rating</Text>
